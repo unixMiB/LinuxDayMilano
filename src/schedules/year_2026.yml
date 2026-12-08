@@ -15,6 +15,7 @@ schedule:
           
           Insieme cercheremo di capire cosa sia veramente Kubernetes, in cosa sia diverso dal Docker Compose che già usi e cosa voglia dire in pratica tenerlo in casa, anche su hardware dalle risorse limitate. Così potrai decidere se farlo diventare il cuore del tuo homelab.
         author: "Roberto Bochet"
+        video: "https://www.youtube.com/watch?v=oUIrswzMTAQ"
         room: "T.1.1"
         duration: 45 min
       - title: "Da zero a root: comprendere e spiegare le vulnerabilità Use-After-Free (UAF), un grave problema di sicurezza."
@@ -31,6 +32,7 @@ schedule:
           In questo talk esploreremo vLLM, l'engine open source che ha rivoluzionato l'inferenza degli LLM introducendo il concetto di PagedAttention e di come questa architettura applica i principi della memoria virtuale e della paginazione dei Sistemi Operativi alla memoria GPU.
           Analizzeremo come vLLM elimina lo spreco della VRAM consentendo un Continuous Batching ad altissima efficienza. Concluderemo con una live demo pratica per osservare la PagedAttention in azione e confrontarne le metriche di throughput rispetto agli approcci tradizionali.
         author: "Nicola Bertoli - Red Hat"
+        video: "https://www.youtube.com/watch?v=qs0AtwIlyyE"
         room: "T.1.3"
         duration: 45 min
   - time: "10:30"
@@ -45,6 +47,7 @@ schedule:
           
           Non serve conoscere Open vSwitch o OpenFlow: l'obiettivo non è imparare comandi, ma capire cosa succede dietro le quinte quando Linux collega container e VM.
         author: "Timothy Redaelli - Red Hat"
+        video: "https://www.youtube.com/watch?v=YfhqcdSCIlA"
         room: "T.1.1"
         duration: 45 min
       - title: "È mio questo pacchetto? Com'è fatto un Package manager"
@@ -53,6 +56,7 @@ schedule:
           Gli argomenti che verranno trattati sono, in ordine: cos'è un Package Manager e perché è essenziale conoscerlo della propria distribuzione. Si proseguirà facendo un rapido confronto tra i più famosi. Infine verrà trattato in maniera più descrittiva il processo di creazione di pacchetti nei vari metodi di distribuzione.
           Tutto questo sarà utile per utenti alle prime armi per mantenere in maniera più consapevole il proprio sistema.
         author: "Daniele Basso - Politecnico Open unix Labs"
+        video: "https://www.youtube.com/watch?v=Ee3ioy9wSZU"
         room: "T.1.2"
         duration: 45 min
   - time: "11:30"
@@ -68,6 +72,7 @@ schedule:
           In questo talk vedremo come la tecnologia eBPF cambia completamente le regole del gioco. Presenterò funkoverage, un tool open-source scritto in Go che permette di ottenere il code coverage a livello di singola funzione su qualsiasi binario ELF, senza toccare una riga di codice e con un overhead trascurabile (< 2%).
           Dimostreremo live il tracciamento su binari standard di sistema, mostrando come sia possibile fare QA moderno a livello di kernel su qualsiasi software nativo.
         author: "Andrea Manzini - SUSE"
+        video: "https://www.youtube.com/watch?v=HWc085z44dQ"
         room: "T.1.1"
         duration: 45 min
       - title: "From CI to Compromise: Inside a Real Python Supply Chain Attack"
@@ -83,6 +88,7 @@ schedule:
         description: >
           Un racconto pratico di una migrazione reale completata nel 2026 per una PMI lombarda di cinque postazioni. Dal primo contatto con il cliente alla settimana di formazione on-site, passando per i problemi tecnici reali: driver Epson WF-C579R su Kubuntu 26.04 con driverless IPP, RustDesk su VPS self-hosted come soluzione per il remote desktop su Wayland, configurazione Samba per la scansione in rete, stack completo con Nextcloud, Mattermost, pfSense e WireGuard. Non teoria — quello che succede davvero quando porti Linux in un ufficio che non sa cosa sia Linux. Il talk include anche la dimensione umana della migrazione: resistenza al cambiamento, formazione del personale, e perché essere presenti fisicamente la prima settimana fa la differenza tra successo e fallimento.
         author: "Mišo Oroz - Zerolock"
+        video: "https://www.youtube.com/watch?v=-bpcGruOxow"
         room: "T.1.3"
         duration: 45 min
   - time: "12:45"
@@ -98,6 +104,7 @@ schedule:
           Through a network that has run in production for months, we'll cover why Tahoe-LAFS fits an untrusted-host threat model (and what a dormant upstream costs), how a Git manifest replaces a central authority, and the war stories: an update that silently detached a 1TB disk, a fingerprint-collision hole, a self-updater that rolls back, a replication census that turned "it's redundant" into a number.
           Live demo: we take a node down and download the file anyway.
         author: "Alessandro De Filippo - Celonis"
+        video: "https://www.youtube.com/watch?v=-KToz5oI140"
         room: "T.1.1"
         duration: 45 min
       - title: "Le difficoltà di chi vuole passare a Linux spiegate a noi esperti"
@@ -108,6 +115,7 @@ schedule:
           Perchè per diffondere Linux tra gli utenti, oggi, è diverso.
           E noi possiamo aiutarli meglio se sappiamo cosa risolvere prima.
         author: "Valentino Spataro - Fedimedia"
+        video: "https://www.youtube.com/watch?v=AVE1xr0Ni70"
         room: "T.1.3"
         duration: 45 min
   - time: "14:45"
@@ -118,6 +126,7 @@ schedule:
           Copyright, volontariato, distro-hopping, GNU, bestie varie, community, associazionismo, LUG, GLUG, Wikidata, AI proprietarie, brevetti, ... la sai?
         author: "Valerio Bozzolan - Italian Linux Society"
         room: "T.1.1"
+        video: "https://www.youtube.com/watch?v=S4YO-MI5Oo4"
         duration: 60 min
       - title: "Quando i fotoni ribaltano i bit: come difendersi dalla Silent Data Corruption?"
         description: >
@@ -159,12 +168,14 @@ schedule:
           
           Spesso il mondo delle radiofrequenze spaventa, ma Meshtastic sta cambiando le regole del gioco. Questo talk esplorerà il fenomeno concentrandosi sulla sua incredibile facilità d'uso e sullo stato attuale della rete it Italia, un'infrastruttura mesh costruita dal basso, tetto dopo tetto. Vedremo come configurare un nodo in pochi minuti direttamente dal telefono e come la community sta democratizzando l'accesso alle comunicazioni off-grid. Non serve essere radioamatori per riprendersi la proprietà dei propri messaggi: basta la curiosità
         author: "Lorenzo Andreasi - Politecnico Open unix Labs"
+        video: "https://www.youtube.com/watch?v=1HYIWpQrG60"
         room: "T.1.2"
         duration: 45 min
       - title: "Routing automatico degli LLM su Kubernetes: locale o cloud? Decide il gateway"
         description: >
           Gli LLM entrano nei workflow di operations, ma ogni chiamata verso un modello esterno è un problema di costi, latenza e sovranità del dato. In questo talk mostro come costruire su Kubernetes un gateway OpenAI-compatible che decide automaticamente dove eseguire ogni richiesta: un modello locale servito con vLLM per le richieste di routine, un modello SOTA esterno solo quando serve e solo se il contenuto lo consente. Due filtri guidano il routing: un Efficiency Gate che valuta complessità e costo, e un Privacy Gate che intercetta PII e dati riservati imponendo l'esecuzione locale. Tutto open source: Kuadrant (Authorino e Limitador) per policy e rate limiting, LiteLLM come proxy verso i modelli, Presidio per rilevare i dati sensibili, Ansible per l'automazione. Vedremo architettura, scelte di design, una demo e le lezioni apprese sul triage automatico degli incidenti. Target: SRE, platform engineer e chi vuole usare gli LLM in produzione senza cedere il controllo dei dati.
         author: "Amedeo Salvati - Red Hat"
+        video: "https://www.youtube.com/watch?v=Pq2xLFM7w6k"
         room: "T.1.3"
         duration: 45 min
   - time: "17:00"
@@ -173,12 +184,14 @@ schedule:
         description: >
           Vuoi contribuire al kernel Linux ma non sai dove cominciare? Questa breve e accessibile guida ti mostrerà come: 1) mettere in piedi da zero un sistema in locale per sviluppare, 2) cercare qualcosa su cui lavorare, 3) fare modifiche al kernel e testarle, 4) inviare una patch (incrociando le dita). Dopo questo talk avrai le idee chiare su come procedere e diventare in poco tempo un "kernel contributor".
         author: "Rigel Di Scala"
+        video: "https://www.youtube.com/watch?v=tUzwsesmy4w"
         room: "T.1.1"
         duration: 45 min
       - title: "LOng RAnge e low power Internet Of Things, Weather Report ed altro su una rete alternativa,software open source in radio trasmission ,svx link sistem"
         description: >
           Si presenterà il sistema LO.RA e relative applicazioni software realizzate, il sistema di interconnessione di nodi radio tramite sistema Linux swx Link in ambito di sperimentazione radioamatoriale
         author: "RADIOAMATEUR LO.RA SYSTEM AND SWX LINK OPEN SOURCE - C.I.S.A.R. SEZIONE OROBIE"
+        video: "https://www.youtube.com/watch?v=S6--kQdjOug"
         room: "T.1.2"
         duration: 45 min
       - title: "Le Libertà del Software Libero applicate alle architetture di apprendimento automatico"
@@ -197,12 +210,14 @@ schedule:
           In questo talk parleremo di come gestisco questi sistemi trattandoli come configurazioni versionate e riproducibili. Vedremo come usare bootc per definire il sistema operativo tramite una container image, Quadlet e systemd per eseguire i servizi con Podman, Ansible per applicare la configurazione e SOPS per gestire i segreti senza conservarli in chiaro.
           Completeremo il quadro con Nebula, per collegare in modo sicuro macchine distribuite senza dipendere dalla rete locale o da un provider VPN esterno.
         author: "Fabio Alessandro \"Fale\" Locati"
+        video: "https://www.youtube.com/watch?v=zXMnCri5WawS"
         room: "T.1.1"
         duration: 45 min
       - title: "5 cose che Bash sa fare che non sai che sa fare"
         description: >
           Nel talk, dopo una breve introduzione su Bash e il concetto di fork(), parlerò di 5 cose che sa fare nativamente (ovvero senza l'ausilio delle coreutils), che spesso vengono relegate a binari esterni, rendendo lo script meno portabile e più lento.
         author: "jep - Politecnico Open unix Labs"
+        video: "https://www.youtube.com/watch?v=reditHlfyJU"
         room: "T.1.2"
         duration: 45 min
   - time: "19:00"
